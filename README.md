@@ -1,3 +1,19 @@
+# ai-daily-wechat · Fail-Safe Daily AI Briefing Pipeline
+
+<p>
+  <img src="https://img.shields.io/badge/RUNTIME-PYTHON_3.12_STDLIB-0E7490?style=flat-square&labelColor=0B1324" alt="Python 3.12 Stdlib" />
+  <img src="https://img.shields.io/badge/CI%2FCD-GITHUB_ACTIONS-0369A1?style=flat-square&labelColor=0B1324" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/RELIABILITY-GRACEFUL_DEGRADATION-047857?style=flat-square&labelColor=0B1324" alt="Graceful Degradation" />
+</p>
+
+> **English Executive Overview** — A **zero-dependency** Python 3.12 + GitHub Actions daily AI executive briefing pipeline (`AIHOT Daily Feed → Optional Qwen Synthesis → ServerChan Turbo → WeChat`).
+> - **Strict Source Grounding**: Enforces Beijing-date validation, exact verbatim provenance for extracted English expressions, and never pads missing slots with stale news.
+> - **Graceful Degradation & Fail-Safe Defaults**: Automatically falls back to clean raw excerpts on LLM timeout, quota exhaustion, truncation, or schema validation failure. `git push` runs offline unit tests only and never triggers live model/webhook calls by default.
+
+---
+
+## 中文说明
+
 # ☀️ 每日简报 · 微信私密阅读
 
 AIHOT 当天日报 → 可选 Qwen 标题解读 → Server酱 Turbo → 已绑定微信渠道。
